@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=userscripts)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=userscripts)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=userscripts)
 <!-- links:end -->
 
 Drei Userscripts für Tampermonkey, die ich mir 2016 bei meinem damaligen Arbeitgeber gebastelt habe. Alle drei hängen an Seiten, mit denen ich täglich zu tun hatte.
@@ -26,3 +27,5 @@ Blendet auf der Bitbucket-Pull-Request-Übersicht die Requests aus, die mich nic
 ## Hinweis
 
 Alle drei Skripte matchen auf Domains meines damaligen Arbeitgebers und auf die Bitbucket- und Jira-Oberflächen von 2016. Sie funktionieren heute nirgends mehr unverändert. Sie liegen hier als Notiz, wie sich so etwas mit ein paar Zeilen jQuery lösen ließ.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=userscripts).
